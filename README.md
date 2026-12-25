@@ -1,12 +1,1 @@
-```lua
--- ~/whoami
-
-local faris = {
-  role = "people technology analyst",
-  company = "srw&co.",
-  location = "south jakarta, indonesia",
-  harness = "pi",
-  languages = { "typescript", "javascript", "python", "r" },
-  linkedin = "https://www.linkedin.com/in/farissaifuddinwafiq/",
-}
-```
+<img src="./scene.svg" width="100%" alt="Pixel art of a wizard casting chain lightning at three monsters outside a ruined temple at night">
